@@ -1,1 +1,1 @@
-{"client_name":"sems-test","redirect_uris":["http://localhost:8765/cb"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"token_endpoint_auth_method":"none","scope":"mcp:dune:full"}
+{"client_id":"https://cdn.jsdelivr.net/gh/semfck/dune-oauth-client@master/client.json","client_name":"sems-test","client_uri":"https://dune.com","redirect_uris":["http://localhost:8765/cb"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"token_endpoint_auth_method":"none","scope":"mcp:dune:full"}
